@@ -1,0 +1,17 @@
+{
+  "kind": "passive",
+  "icon": "minecraft:compass",
+  "unlock": {
+    "currency": 32,
+    "items": [
+      {
+        "item": "minecraft:compass",
+        "count": 1
+      },
+      {
+        "item": "minecraft:paper",
+        "count": 8
+      }
+    ]
+  }
+}

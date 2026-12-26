@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": {
+      "item": "minecraft:black_wool"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "N": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    " W ",
+    "SNS",
+    "W W"
+  ],
+  "result": {
+    "id": "xenostoolbelt:tent_black",
+    "count": 1
+  }
+}

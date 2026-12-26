@@ -1,0 +1,20 @@
+{
+  "kind": "ability",
+  "icon": "minecraft:cobweb",
+  "charges": 3,
+  "cooldown_seconds": 40,
+  "range": 16,
+  "unlock": {
+    "currency": 14,
+    "items": [
+      {
+        "item": "minecraft:string",
+        "count": 6
+      },
+      {
+        "item": "minecraft:flint",
+        "count": 4
+      }
+    ]
+  }
+}

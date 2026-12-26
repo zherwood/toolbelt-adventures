@@ -1,0 +1,7 @@
+{
+  "kind": "passive",
+  "icon": "minecraft:gold_nugget",
+  "unlock": {
+    "currency": 8
+  }
+}
