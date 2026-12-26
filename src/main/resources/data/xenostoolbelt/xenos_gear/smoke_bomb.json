@@ -1,0 +1,20 @@
+{
+  "kind": "ability",
+  "icon": "minecraft:gunpowder",
+  "charges": 2,
+  "cooldown_seconds": 90,
+  "range": 6,
+  "unlock": {
+    "currency": 14,
+    "items": [
+      {
+        "item": "minecraft:gunpowder",
+        "count": 6
+      },
+      {
+        "item": "minecraft:coal",
+        "count": 2
+      }
+    ]
+  }
+}

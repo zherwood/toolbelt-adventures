@@ -1,0 +1,13 @@
+{
+  "kind": "passive",
+  "icon": "minecraft:leather_chestplate",
+  "unlock": {
+    "currency": 16,
+    "items": [
+      {
+        "item": "minecraft:leather",
+        "count": 6
+      }
+    ]
+  }
+}

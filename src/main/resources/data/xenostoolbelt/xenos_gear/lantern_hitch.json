@@ -1,0 +1,6 @@
+{
+  "kind": "passive",
+  "icon": "minecraft:lantern",
+  "range": 8,
+  "starter": true
+}

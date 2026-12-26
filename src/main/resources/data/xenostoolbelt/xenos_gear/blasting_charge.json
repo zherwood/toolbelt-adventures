@@ -1,0 +1,20 @@
+{
+  "kind": "ability",
+  "icon": "minecraft:tnt",
+  "charges": 2,
+  "cooldown_seconds": 120,
+  "range": 3,
+  "unlock": {
+    "currency": 28,
+    "items": [
+      {
+        "item": "minecraft:gunpowder",
+        "count": 12
+      },
+      {
+        "item": "minecraft:tnt",
+        "count": 1
+      }
+    ]
+  }
+}

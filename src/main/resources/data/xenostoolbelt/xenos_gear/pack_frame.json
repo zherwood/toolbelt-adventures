@@ -1,0 +1,13 @@
+{
+  "kind": "passive",
+  "icon": "minecraft:barrel",
+  "unlock": {
+    "currency": 20,
+    "items": [
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 4
+      }
+    ]
+  }
+}

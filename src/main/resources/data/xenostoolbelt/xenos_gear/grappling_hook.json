@@ -1,0 +1,20 @@
+{
+  "kind": "ability",
+  "icon": "minecraft:fishing_rod",
+  "charges": 3,
+  "cooldown_seconds": 45,
+  "range": 32,
+  "unlock": {
+    "currency": 24,
+    "items": [
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 6
+      },
+      {
+        "item": "minecraft:string",
+        "count": 16
+      }
+    ]
+  }
+}
