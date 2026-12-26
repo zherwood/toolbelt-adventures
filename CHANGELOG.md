@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.8.1
+- Fix crash on world load: the gear loader was created before its JSON reader was set up
+
 ## 0.8.0
 - Guide book: chapters plus a page for every piece of gear, given on first join, or with `/toolbelt guide`
 - Guide menu at the tent: chapter quick reference, all gear with numbers, and a button for the book

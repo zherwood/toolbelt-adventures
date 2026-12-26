@@ -16,8 +16,9 @@ import java.util.TreeMap;
 
 /** Loads every gear definition from data packs (data/&lt;ns&gt;/xenos_gear/*.json) on world load and /reload. */
 public final class GearManager extends SimpleJsonResourceReloadListener {
-    public static final GearManager INSTANCE = new GearManager();
+    // GSON must come before INSTANCE: static fields are set in order, and the constructor below needs it.
     private static final Gson GSON = new GsonBuilder().create();
+    public static final GearManager INSTANCE = new GearManager();
 
     private volatile Map<ResourceLocation, Gear> gear = Map.of();
 
