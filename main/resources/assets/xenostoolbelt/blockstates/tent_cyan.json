@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "xenostoolbelt:block/tent_cyan"
+    },
+    "axis=x": {
+      "model": "xenostoolbelt:block/tent_cyan",
+      "y": 90
+    }
+  }
+}
