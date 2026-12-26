@@ -1,7 +1,0 @@
-{
-  "kind": "ability",
-  "icon": "minecraft:paper",
-  "charges": 3,
-  "cooldown_seconds": 60,
-  "starter": true
-}

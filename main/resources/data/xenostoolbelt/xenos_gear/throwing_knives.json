@@ -1,8 +1,0 @@
-{
-  "kind": "ability",
-  "icon": "minecraft:iron_sword",
-  "charges": 5,
-  "cooldown_seconds": 20,
-  "range": 20,
-  "starter": true
-}
